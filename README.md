@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2443-sum-of-number-and-its-reverse](https://github.com/satyamhub/leetcode/tree/main/C++/Medium/2443-sum-of-number-and-its-reverse/) | Medium |
 | [2485-find-the-pivot-integer](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/2485-find-the-pivot-integer/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/2769-find-the-maximum-achievable-number/) | Easy |
+| [3432-count-partitions-with-even-sum-difference](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/3432-count-partitions-with-even-sum-difference/) | Easy |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/3658-gcd-of-odd-and-even-sums/) | Easy |
 | [3783-mirror-distance-of-an-integer](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/3783-mirror-distance-of-an-integer/) | Easy |
 | [3870-count-commas-in-range](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/3870-count-commas-in-range/) | Easy |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2161-partition-array-according-to-given-pivot](https://github.com/satyamhub/leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/satyamhub/leetcode/tree/main/C++/Medium/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
+| [3432-count-partitions-with-even-sum-difference](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/3432-count-partitions-with-even-sum-difference/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/3467-transform-array-by-parity/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/3701-compute-alternating-sum/) | Easy |
 | [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/satyamhub/leetcode/tree/main/C++/Medium/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i/) | Medium |
@@ -321,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/satyamhub/leetcode/tree/main/C++/Medium/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/satyamhub/leetcode/tree/main/C++/Medium/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [2485-find-the-pivot-integer](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/2485-find-the-pivot-integer/) | Easy |
+| [3432-count-partitions-with-even-sum-difference](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/3432-count-partitions-with-even-sum-difference/) | Easy |
 | [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/satyamhub/leetcode/tree/main/C++/Medium/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |

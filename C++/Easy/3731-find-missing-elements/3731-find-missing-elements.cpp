@@ -1,22 +1,18 @@
 class Solution {
 public:
     vector<int> findMissingElements(vector<int>& nums) {
-        vector<int>freq(101, -1);
+        
+        unordered_set<int> st(nums.begin(), nums.end());
 
-        int small=INT_MAX;
-        int large=INT_MIN;
+        int small = *min_element(nums.begin(), nums.end());
+        int large = *max_element(nums.begin(), nums.end());
 
-        for(int i=0; i<nums.size(); i++){
-            small=min(small, nums[i]);
-            large=max(large, nums[i]);
+        vector<int> ans;
 
-            freq[nums[i]]=1;
-        }
-
-        vector<int>ans;
-
-        for(int i=small; i<=large; i++){
-            if(freq[i]==-1) ans.push_back(i);
+        for (int i = small; i <= large; i++) {
+            if (!st.count(i)) {
+                ans.push_back(i);
+            }
         }
 
         return ans;

@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3432-count-partitions-with-even-sum-difference](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/3432-count-partitions-with-even-sum-difference/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/3467-transform-array-by-parity/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/3701-compute-alternating-sum/) | Easy |
+| [3731-find-missing-elements](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/3731-find-missing-elements/) | Easy |
 | [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/satyamhub/leetcode/tree/main/C++/Medium/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i/) | Medium |
 | [4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement](https://github.com/satyamhub/leetcode/tree/main/C++/Medium/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement/) | Medium |
 ## Binary Search
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/satyamhub/leetcode/tree/main/C++/Medium/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [3146-permutation-difference-between-two-strings](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/3146-permutation-difference-between-two-strings/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/3541-find-most-frequent-vowel-and-consonant/) | Easy |
+| [3731-find-missing-elements](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/3731-find-missing-elements/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/satyamhub/leetcode/tree/main/C++/Medium/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/satyamhub/leetcode/tree/main/C++/Medium/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i/) | Medium |
 | [4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement](https://github.com/satyamhub/leetcode/tree/main/C++/Medium/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement/) | Medium |
@@ -279,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1838-frequency-of-the-most-frequent-element](https://github.com/satyamhub/leetcode/tree/main/C++/Medium/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/3467-transform-array-by-parity/) | Easy |
+| [3731-find-missing-elements](https://github.com/satyamhub/leetcode/tree/main/C++/Easy/3731-find-missing-elements/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
